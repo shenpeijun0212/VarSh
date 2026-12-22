@@ -1,0 +1,123 @@
+{
+  "continuous_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "onehot_groups": {
+    "job": [
+      6,
+      18
+    ],
+    "marital": [
+      18,
+      21
+    ],
+    "education": [
+      21,
+      25
+    ],
+    "default": [
+      25,
+      27
+    ],
+    "housing": [
+      27,
+      29
+    ],
+    "loan": [
+      29,
+      31
+    ],
+    "contact": [
+      31,
+      34
+    ],
+    "month": [
+      34,
+      46
+    ],
+    "poutcome": [
+      46,
+      50
+    ]
+  },
+  "feature_names": [
+    "age",
+    "balance",
+    "day",
+    "campaign",
+    "pdays",
+    "previous",
+    "job=admin.",
+    "job=blue-collar",
+    "job=entrepreneur",
+    "job=housemaid",
+    "job=management",
+    "job=retired",
+    "job=self-employed",
+    "job=services",
+    "job=student",
+    "job=technician",
+    "job=unemployed",
+    "job=unknown",
+    "marital=divorced",
+    "marital=married",
+    "marital=single",
+    "education=primary",
+    "education=secondary",
+    "education=tertiary",
+    "education=unknown",
+    "default=no",
+    "default=yes",
+    "housing=no",
+    "housing=yes",
+    "loan=no",
+    "loan=yes",
+    "contact=cellular",
+    "contact=telephone",
+    "contact=unknown",
+    "month=apr",
+    "month=aug",
+    "month=dec",
+    "month=feb",
+    "month=jan",
+    "month=jul",
+    "month=jun",
+    "month=mar",
+    "month=may",
+    "month=nov",
+    "month=oct",
+    "month=sep",
+    "poutcome=failure",
+    "poutcome=other",
+    "poutcome=success",
+    "poutcome=unknown"
+  ],
+  "source_url": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+  "group_definition": "SHA256 of cleaned canonical vector, little-endian float32, continuous first then complete One-Hot",
+  "source_sha256": {
+    "data/raw/bank_marketing/bank_marketing.zip": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4",
+    "data/raw/bank_marketing/bank-full.csv": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d"
+  },
+  "dataset": "bank_marketing",
+  "shape": [
+    45211,
+    50
+  ],
+  "dtype": "float32",
+  "class_counts": [
+    39922,
+    5289
+  ],
+  "group_count": 45195,
+  "split_seed": 20261201,
+  "range_convention": "[start, stop)",
+  "metrics": [
+    "binary_f1"
+  ],
+  "representation_ready": true
+}

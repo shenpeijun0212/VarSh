@@ -1,0 +1,123 @@
+{
+  "continuous_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "onehot_groups": {
+    "SEX": [
+      20,
+      22
+    ],
+    "EDUCATION": [
+      22,
+      26
+    ],
+    "MARRIAGE": [
+      26,
+      29
+    ]
+  },
+  "feature_names": [
+    "LIMIT_BAL",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "SEX=1",
+    "SEX=2",
+    "EDUCATION=1",
+    "EDUCATION=2",
+    "EDUCATION=3",
+    "EDUCATION=4",
+    "MARRIAGE=1",
+    "MARRIAGE=2",
+    "MARRIAGE=3"
+  ],
+  "source_url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+  "discrete_attributes": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "time_blocks": {
+    "PAY_": [
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6"
+    ],
+    "BILL_AMT": [
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT3",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6"
+    ],
+    "PAY_AMT": [
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6"
+    ]
+  },
+  "group_definition": "SHA256 of cleaned canonical vector, little-endian float32, continuous first then complete One-Hot",
+  "source_sha256": {
+    "data/raw/credit_card_default/credit_card_default.zip": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+    "data/raw/credit_card_default/default of credit card clients.xls": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933"
+  },
+  "dataset": "credit_card_default",
+  "shape": [
+    30000,
+    29
+  ],
+  "dtype": "float32",
+  "class_counts": [
+    23364,
+    6636
+  ],
+  "group_count": 29944,
+  "split_seed": 20261201,
+  "range_convention": "[start, stop)",
+  "metrics": [
+    "binary_f1"
+  ],
+  "representation_ready": true
+}

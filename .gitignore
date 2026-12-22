@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Prepared large binary arrays, raw downloads, and coalition caches
+data/raw/
+data/benchmark_v2/*/*.npy
+data/benchmark_v2/*/*.npz
+data/benchmark_v2/weights/
+results/exp_infra_cache/
+results/checkpoints/
+results/figures_tikz/

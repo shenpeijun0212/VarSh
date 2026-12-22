@@ -1,0 +1,112 @@
+{
+  "feature_names": [
+    "Elevation",
+    "Aspect",
+    "Slope",
+    "Horizontal_Distance_To_Hydrology",
+    "Vertical_Distance_To_Hydrology",
+    "Horizontal_Distance_To_Roadways",
+    "Hillshade_9am",
+    "Hillshade_Noon",
+    "Hillshade_3pm",
+    "Horizontal_Distance_To_Fire_Points",
+    "Wilderness_1",
+    "Wilderness_2",
+    "Wilderness_3",
+    "Wilderness_4",
+    "Soil_1",
+    "Soil_2",
+    "Soil_3",
+    "Soil_4",
+    "Soil_5",
+    "Soil_6",
+    "Soil_7",
+    "Soil_8",
+    "Soil_9",
+    "Soil_10",
+    "Soil_11",
+    "Soil_12",
+    "Soil_13",
+    "Soil_14",
+    "Soil_15",
+    "Soil_16",
+    "Soil_17",
+    "Soil_18",
+    "Soil_19",
+    "Soil_20",
+    "Soil_21",
+    "Soil_22",
+    "Soil_23",
+    "Soil_24",
+    "Soil_25",
+    "Soil_26",
+    "Soil_27",
+    "Soil_28",
+    "Soil_29",
+    "Soil_30",
+    "Soil_31",
+    "Soil_32",
+    "Soil_33",
+    "Soil_34",
+    "Soil_35",
+    "Soil_36",
+    "Soil_37",
+    "Soil_38",
+    "Soil_39",
+    "Soil_40"
+  ],
+  "continuous_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "onehot_groups": {
+    "wilderness": [
+      10,
+      14
+    ],
+    "soil": [
+      14,
+      54
+    ]
+  },
+  "terrain_blocks": [
+    [
+      1,
+      2
+    ],
+    [
+      6,
+      7,
+      8
+    ]
+  ],
+  "group_definition": "SHA256 of cleaned canonical vector, little-endian float32, continuous first then complete One-Hot",
+  "source_sha256": {
+    "data/raw/covertype/covertype.zip": "89a975c2457cd48e824238ae43c5a3cb762e42c4b4078d9b44a4514055105f6d"
+  },
+  "dataset": "covertype",
+  "shape": [
+    581012,
+    54
+  ],
+  "dtype": "float32",
+  "class_counts": [
+    297711,
+    283301
+  ],
+  "group_count": 581012,
+  "split_seed": 20261201,
+  "range_convention": "[start, stop)",
+  "metrics": [
+    "accuracy"
+  ],
+  "representation_ready": true
+}

@@ -1,0 +1,60 @@
+{
+  "s1_imbalance10_f1": {
+    "source": "adult",
+    "seeds": [
+      202601,
+      202602,
+      202603
+    ],
+    "definition": "10% positive in each partition"
+  },
+  "s2_missing_class_fold": {
+    "source": "cifar10",
+    "seeds": [
+      202601,
+      202602,
+      202603
+    ],
+    "definition": "validation fold omits CIFAR class 9"
+  },
+  "s3_duplicate_columns": {
+    "source": "adult",
+    "seeds": [
+      202601,
+      202602,
+      202603
+    ],
+    "definition": "append exact copies of adult age and education-num"
+  },
+  "s4_collinear_continuous": {
+    "source": "synthetic",
+    "seeds": [
+      202601,
+      202602,
+      202603
+    ],
+    "definition": "Gaussian block with population correlation .92"
+  },
+  "s5_orthogonal_rotation": {
+    "source": "synthetic",
+    "seeds": [
+      202601,
+      202602,
+      202603
+    ],
+    "definition": "anisotropic 512-dimensional Gaussian, proper orthogonal rotation"
+  },
+  "s6_single_class_coalition": {
+    "source": "cifar10",
+    "seeds": [
+      202601,
+      202602,
+      202603
+    ],
+    "definition": "30 training rows from one CIFAR class"
+  },
+  "source_features": {
+    "adult": "5 retained continuous attributes",
+    "cifar10": "native flattened CHW uint8 dev images, used for missing-class and single-class fixtures"
+  }
+}
